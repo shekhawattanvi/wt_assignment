@@ -1,0 +1,42 @@
+<!doctype html>
+<html>
+  <head>
+    <title>Guess The Number</title>
+    <link rel="stylesheet" href="/games/guessNum/guess.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bitcount+Grid+Double:wght@100..900&family=Pixelify+Sans:wght@400..700&display=swap"
+      rel="stylesheet"
+    />
+    <link href="https://fonts.cdnfonts.com/css/hiskyflipper" rel="stylesheet" />
+    <link
+      href="https://fonts.cdnfonts.com/css/pf-tempesta-five"
+      rel="stylesheet"
+    />
+  </head>
+
+  <body>
+    <div class="title">Guess The Number</div>
+    <form class="container" id="container">
+      <!-- <div class="divider"></div> -->
+      <div class="subline">LIMITED ATTEMPTS. NO MERCY.</div>
+      <div class="divider"></div>
+      <div class="rules">
+        <div>I AM THINKING OF A NUMBER (1–100)</div>
+        <div>YOU HAVE 5 ATTEMPTS</div>
+        <div>CAN YOU FIND IT?</div>   
+      </div>
+      <div class="divider"></div>
+      <div class="subtext">ENTER YOUR NUMBER</div>
+      <div>
+        <input class="number" id="number" type="text" placeholder="" />
+        <button type="submit">GUESS</button>
+      </div>
+      <div class="result" id="result"></div>
+      <div class="attempts" id="attempts"></div>
+      <button id="restart">PLAY AGAIN</button>
+    </form>
+    <script src="/games/guessNum/guess.js"></script>
+  </body>
+</html>

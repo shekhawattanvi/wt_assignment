@@ -1,0 +1,155 @@
+body {
+    margin: 0;
+    padding: 0;
+    background:
+        linear-gradient(rgba(0, 0, 0, 0.3), rgba(0, 0, 0, 0.3)),
+        url("/imgs/bg3.png") center/cover no-repeat;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-attachment: fixed;
+    background-size: cover;
+    color: white;
+    /* background-color: rgb(255, 255, 162); */
+    min-height: 100dvh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    font-family: "Pixelify Sans", sans-serif;
+    /* overflow: hidden; */
+}
+
+.title {
+    background: linear-gradient(180deg, white, yellow, orange);
+    background-clip: text;
+    color: transparent;
+    font-size: 3.3rem;
+    padding: 10px;
+    padding-bottom: 20px;
+    font-weight: 500;
+    font-family: "HISKYFLIPPERHIBOLD", sans-serif;
+}
+
+.container {
+    padding: 30px;
+    margin: 30px;
+    /* background-color: rgb(255, 255, 255, 0.7); */
+    width: fit-content;
+    display: flex;
+    flex-direction: column;
+    height: fit-content;
+    align-items: center;
+    border: 2px solid #00f7ff;
+    border-radius: 14px;
+    box-shadow:
+        0 0 10px #00f7ff,
+        0 0 15px #00f7ff,
+        0 0 30px #ff4fd8,
+        inset 0 0 10px rgba(255, 255, 255, 0.1);
+}
+
+.score {
+    display: flex;
+    margin: 2rem;
+    justify-content: space-between; 
+    align-items: center;
+    margin: 2rem 0;
+    width: 100%;
+    font-size: 1.5rem;
+}
+
+#comp{
+    background: linear-gradient(180deg, white, gold);
+    background-clip: text;
+    color: transparent;
+}
+
+#player{
+    background: linear-gradient(180deg, white, #ff006a);
+    background-clip: text;
+    color: transparent;
+}
+
+.choose {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 3rem;
+    /* align-items: center; */
+    justify-content: center;
+    margin: 2rem 2rem 0 2rem ;
+}
+
+.card {
+    width: 5rem;
+    height: 5rem;
+    background-color: transparent;
+    /* border-radius: 50%; */
+    cursor: pointer;
+}
+
+.text {
+    font-size: 1.2rem;
+    text-align: center;
+    margin: 2rem;
+}
+#text1{
+    margin: 10px;
+    background: linear-gradient(180deg, white, #ff006a);
+    background-clip: text;
+    color: transparent;
+}
+
+#text2{
+    background: linear-gradient(180deg, white, gold);
+    background-clip: text;
+    color: transparent;
+}
+
+.result {
+    margin-bottom: 20px; 
+    font-size: 1.3rem;
+    background: linear-gradient(180deg, white, #00ff00);
+    background-clip: text;
+    color: transparent;
+}
+#ROCK{
+    background-image: url("/imgs/rock2.png");
+    z-index: 2;
+    background-size:contain;
+}
+#PAPER{
+    background-image: url("/imgs/paper2.png");
+    z-index: 2;
+    background-size:contain;
+    padding: 5px;
+    
+}
+#SCISSORS{
+    background-image: url("/imgs/scissors.png");
+    z-index: 2;
+    background-size:contain;
+}
+.card:hover{
+    transform: scale(1.03);
+}
+button {
+  display: block;
+  margin: 5px auto;
+  padding: 10px 20px;
+  font-size: 1rem;
+  border-radius: 10px;
+  border: none;
+  background-color: #0e76fe;
+  color: white;
+  cursor: pointer;
+  width: fit-content;
+  background: linear-gradient(180deg, #ffafee, #ff00c8);
+  border: 2px solid #ff4fd8;
+  font-family: "Pixelify Sans", sans-serif;
+}
+
+button:hover {
+  box-shadow: 0 0 10px #ff48d7;
+  transform: scale(1.03);
+}

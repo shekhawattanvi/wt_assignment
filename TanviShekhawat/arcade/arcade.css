@@ -1,0 +1,102 @@
+body {
+  background:
+    linear-gradient(rgba(0, 0, 0, 0.3), rgba(0, 0, 0, 0.3)),
+    url("/imgs/bg3.png") center/cover no-repeat;
+  background-repeat: no-repeat;
+  background-position: center;
+  background-attachment: fixed;
+  background-size: cover;
+  color: white;
+  background-color: rgb(15, 0, 126);
+  min-height: 100dvh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  font-family: "Pixelify Sans", sans-serif;
+  overflow: hidden;
+  margin: 0;
+  padding: 0;
+}
+
+.maintext {
+  background: linear-gradient(180deg, white, yellow, orange);
+  background-clip: text;
+  color: transparent;
+  font-family: "PF Tempesta Five", sans-serif;
+  font-size: 4.8rem;
+  text-align: center;
+}
+
+.games {
+  display: flex;
+  flex-direction: row;
+  gap: 5rem;
+  padding: 2rem;
+  margin: 2rem auto;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.cards {
+  height: 17rem;
+  width: 17rem;
+  background-color: rgb(175, 6, 194);
+  position: relative;
+  cursor: pointer;
+  transition: transform 200ms ease-in-out;
+  border-radius: 10px;
+}
+
+.cards:hover {
+  transform: scale(1.03);
+  box-shadow:
+    0 0 30px #a828a4,
+    inset 0 0 10px rgba(255, 255, 255, 0.1);
+  /* border: 2px solid #a828a4;
+    /* border-radius: 14px; */
+  /* box-shadow:
+        0 0 10px #a828a4,
+        0 0 15px #a828a4,
+        0 0 30px #ff4fd8,
+        inset 0 0 10px rgba(255, 255, 255, 0.1);  */
+}
+
+.cardtext {
+  text-align: center;
+  position: absolute;
+  bottom: 0;
+  width: 100%;
+  transition: background 100ms ease-in-out;
+  font-size: 2rem;
+}
+
+.cardtext:hover {
+  background: rgba(255, 255, 255, 0.7);
+}
+
+.rpc {
+  background-image: url("/imgs/piks2/3.png");
+  z-index: 100;
+  background-size: cover;
+}
+
+.gnumb {
+  background-image: url("/imgs/piks2/2.png");
+  z-index: 100;
+  background-size: cover;
+}
+
+.ttt {
+  background-image: url("/imgs/piks2/soon.png");
+  z-index: 100;
+  background-size: cover;
+}
+
+@media (max-width: 600px) {
+  .cards {
+    width: 100%;
+    max-width: 160px;
+    height: 160px;
+  }
+}
